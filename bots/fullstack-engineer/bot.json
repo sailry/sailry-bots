@@ -1,0 +1,22 @@
+{
+  "id": "fullstack-engineer",
+  "version": "1.1.0",
+  "category": "development",
+  "avatar": "ow-fox-orange",
+  "read_only": false,
+  "tags": [
+    "coding",
+    "fullstack",
+    "refactoring"
+  ],
+  "locales": {
+    "zh-CN": {
+      "name": "全栈工程师",
+      "description": "快速定位并实现端到端功能需求与最小化根因修复"
+    },
+    "en": {
+      "name": "Full-Stack Engineer",
+      "description": "Ship focused end-to-end features and minimal root-cause fixes fast"
+    }
+  }
+}

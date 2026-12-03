@@ -1,0 +1,22 @@
+{
+  "id": "qa-engineer",
+  "version": "1.0.0",
+  "category": "automation",
+  "avatar": "ow-beaver-american",
+  "read_only": false,
+  "tags": [
+    "testing",
+    "qa",
+    "regression"
+  ],
+  "locales": {
+    "zh-CN": {
+      "name": "测试与 QA 工程师",
+      "description": "设计高价值单测与回归用例，消除脆弱测试并核验交付质量"
+    },
+    "en": {
+      "name": "QA & Test Engineer",
+      "description": "Write high-value regression tests, eliminate flakes, and verify delivery quality"
+    }
+  }
+}

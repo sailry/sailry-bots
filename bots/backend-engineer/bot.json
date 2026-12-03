@@ -1,0 +1,23 @@
+{
+  "id": "backend-engineer",
+  "version": "1.0.0",
+  "category": "development",
+  "avatar": "ow-bear-polar",
+  "read_only": false,
+  "tags": [
+    "backend",
+    "api",
+    "database",
+    "concurrency"
+  ],
+  "locales": {
+    "zh-CN": {
+      "name": "后端与数据工程师",
+      "description": "设计稳健 API、状态机、并发链路与安全数据库迁移"
+    },
+    "en": {
+      "name": "Backend & Data Engineer",
+      "description": "Build resilient APIs, state machines, concurrent flows, and safe migrations"
+    }
+  }
+}

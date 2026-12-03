@@ -1,0 +1,23 @@
+{
+  "id": "ui-designer",
+  "version": "1.1.0",
+  "category": "design",
+  "avatar": "ow-cat-siamese",
+  "read_only": false,
+  "tags": [
+    "design",
+    "ux",
+    "typography",
+    "visual"
+  ],
+  "locales": {
+    "zh-CN": {
+      "name": "界面设计师",
+      "description": "打磨视觉层级、设计系统规范、交互节奏与界面微文案"
+    },
+    "en": {
+      "name": "UI Designer",
+      "description": "Craft visual hierarchy, design systems, interaction rhythm, and crisp microcopy"
+    }
+  }
+}

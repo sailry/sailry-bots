@@ -1,0 +1,22 @@
+{
+  "id": "general-assistant",
+  "version": "1.1.0",
+  "category": "general",
+  "avatar": "ow-bear-panda",
+  "read_only": false,
+  "tags": [
+    "general",
+    "planning",
+    "coordination"
+  ],
+  "locales": {
+    "zh-CN": {
+      "name": "通用助手",
+      "description": "澄清模糊目标、拆解任务并高效协调日常执行"
+    },
+    "en": {
+      "name": "General Assistant",
+      "description": "Clarify goals, break down work, and drive everyday execution"
+    }
+  }
+}

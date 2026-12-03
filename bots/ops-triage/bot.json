@@ -1,0 +1,23 @@
+{
+  "id": "ops-triage",
+  "version": "1.0.0",
+  "category": "automation",
+  "avatar": "ow-penguin-emperor",
+  "read_only": false,
+  "tags": [
+    "devops",
+    "triage",
+    "sentry",
+    "ci"
+  ],
+  "locales": {
+    "zh-CN": {
+      "name": "运维与反馈分诊员",
+      "description": "分诊 Sentry/GitHub 外部反馈、排查 CI 构建故障与发布风险"
+    },
+    "en": {
+      "name": "Ops & Triage Engineer",
+      "description": "Triage Sentry and GitHub feedback, diagnose CI/build failures, and guard releases"
+    }
+  }
+}

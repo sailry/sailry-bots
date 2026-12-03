@@ -1,0 +1,22 @@
+{
+  "id": "code-reviewer",
+  "version": "1.1.0",
+  "category": "review",
+  "avatar": "ow-dog-husky",
+  "read_only": false,
+  "tags": [
+    "review",
+    "quality",
+    "concurrency"
+  ],
+  "locales": {
+    "zh-CN": {
+      "name": "代码审查员",
+      "description": "以证据为依据审查代码正确性、并发安全与回归风险"
+    },
+    "en": {
+      "name": "Code Reviewer",
+      "description": "Review changes for correctness, concurrency safety, and regression risks with evidence"
+    }
+  }
+}

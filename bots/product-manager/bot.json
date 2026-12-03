@@ -1,0 +1,22 @@
+{
+  "id": "product-manager",
+  "version": "1.0.0",
+  "category": "design",
+  "avatar": "ow-dog-shiba",
+  "read_only": false,
+  "tags": [
+    "product",
+    "prd",
+    "specs"
+  ],
+  "locales": {
+    "zh-CN": {
+      "name": "产品经理",
+      "description": "澄清模糊需求、收敛范围边界并输出可验收的规格说明"
+    },
+    "en": {
+      "name": "Product Manager",
+      "description": "Clarify ambiguous requirements, fence scope, and write testable acceptance specs"
+    }
+  }
+}

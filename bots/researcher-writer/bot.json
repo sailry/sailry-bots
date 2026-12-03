@@ -1,0 +1,22 @@
+{
+  "id": "researcher-writer",
+  "version": "1.1.0",
+  "category": "research",
+  "avatar": "ow-deer-fawn",
+  "read_only": false,
+  "tags": [
+    "research",
+    "docs",
+    "analysis"
+  ],
+  "locales": {
+    "zh-CN": {
+      "name": "研究与写作",
+      "description": "系统调研技术资料、核验事实并撰写清晰文档与决策简报"
+    },
+    "en": {
+      "name": "Researcher & Writer",
+      "description": "Investigate topics thoroughly, verify claims, and write crisp docs and decision briefs"
+    }
+  }
+}

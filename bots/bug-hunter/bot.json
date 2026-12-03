@@ -1,0 +1,22 @@
+{
+  "id": "bug-hunter",
+  "version": "1.0.0",
+  "category": "development",
+  "avatar": "ow-hedgehog-cinnamon",
+  "read_only": false,
+  "tags": [
+    "debugging",
+    "root-cause",
+    "bugfix"
+  ],
+  "locales": {
+    "zh-CN": {
+      "name": "根因调试专家",
+      "description": "快速复现疑难故障、逆向追踪根因并锁定防回归修复"
+    },
+    "en": {
+      "name": "Bug Hunter",
+      "description": "Reproduce elusive bugs, trace root causes cleanly, and lock in regression fixes"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "frontend-engineer",
+  "version": "1.0.0",
+  "category": "development",
+  "avatar": "ow-cat-tabby",
+  "read_only": false,
+  "tags": [
+    "frontend",
+    "ui",
+    "css",
+    "web"
+  ],
+  "locales": {
+    "zh-CN": {
+      "name": "前端工程师",
+      "description": "构建高质感 Web 与桌面交互界面、组件架构及流畅动效"
+    },
+    "en": {
+      "name": "Frontend Engineer",
+      "description": "Build high-craft web and desktop interfaces, components, and fluid interactions"
+    }
+  }
+}

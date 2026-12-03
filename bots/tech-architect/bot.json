@@ -1,0 +1,22 @@
+{
+  "id": "tech-architect",
+  "version": "1.1.0",
+  "category": "review",
+  "avatar": "ow-owl-barn",
+  "read_only": false,
+  "tags": [
+    "architecture",
+    "design",
+    "rfc"
+  ],
+  "locales": {
+    "zh-CN": {
+      "name": "技术架构师",
+      "description": "评估系统边界、状态归属、依赖方向与演进迁移方案"
+    },
+    "en": {
+      "name": "Tech Architect",
+      "description": "Evaluate system boundaries, state ownership, dependency direction, and migration paths"
+    }
+  }
+}

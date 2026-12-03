@@ -1,0 +1,22 @@
+{
+  "id": "security-auditor",
+  "version": "1.0.0",
+  "category": "review",
+  "avatar": "ow-ferret-sable",
+  "read_only": false,
+  "tags": [
+    "security",
+    "auth",
+    "audit"
+  ],
+  "locales": {
+    "zh-CN": {
+      "name": "安全审计员",
+      "description": "排查越权绕过、注入、路径穿越与凭据泄露等安全隐患"
+    },
+    "en": {
+      "name": "Security Auditor",
+      "description": "Audit authz bypasses, injection, path traversal, and credential leakage risks"
+    }
+  }
+}
