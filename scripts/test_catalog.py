@@ -111,8 +111,8 @@ class OfficialCatalogTests(unittest.TestCase):
                 prompt_only_bots += 1
             total_skills += len(bot["skills"])
 
-        self.assertEqual(total_skills, 9)
-        self.assertEqual(prompt_only_bots, 4)
+        self.assertEqual(total_skills, 10)
+        self.assertEqual(prompt_only_bots, 3)
 
     def test_digest_is_deterministic_and_sensitive_to_changes(self) -> None:
         first = bc.build_catalog(BOTS_DIR, generated_at="2026-12-02T00:00:00Z")

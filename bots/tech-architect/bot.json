@@ -1,13 +1,14 @@
 {
   "id": "tech-architect",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "category": "review",
   "avatar": "ow-owl-barn",
   "read_only": false,
   "tags": [
     "architecture",
     "design",
-    "rfc"
+    "rfc",
+    "audit"
   ],
   "locales": {
     "zh-CN": {
